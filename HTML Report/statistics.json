@@ -1,0 +1,34 @@
+{
+  "POST Create User" : {
+    "transaction" : "POST Create User",
+    "sampleCount" : 3,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 552.6666666666666,
+    "medianResTime" : 546.0,
+    "minResTime" : 505.0,
+    "maxResTime" : 607.0,
+    "pct1ResTime" : 607.0,
+    "pct2ResTime" : 607.0,
+    "pct3ResTime" : 607.0,
+    "throughput" : 0.009238899462296052,
+    "receivedKBytesPerSec" : 0.021497282993649797,
+    "sentKBytesPerSec" : 0.0024721273951846855
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 3,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 552.6666666666666,
+    "medianResTime" : 546.0,
+    "minResTime" : 505.0,
+    "maxResTime" : 607.0,
+    "pct1ResTime" : 607.0,
+    "pct2ResTime" : 607.0,
+    "pct3ResTime" : 607.0,
+    "throughput" : 0.009238899462296052,
+    "receivedKBytesPerSec" : 0.021497282993649797,
+    "sentKBytesPerSec" : 0.0024721273951846855
+  }
+}
